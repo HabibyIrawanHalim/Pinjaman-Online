@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&display=swap');
+
+:root {
+    --bg: #0f172a;
+    --primary: #8b5cf6;
+    --secondary: #06b6d4;
+    --text: #f8fafc;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 10%;
+    align-items: center;
+}
+
+.logo { font-size: 1.5rem; font-weight: 800; letter-spacing: -1px; }
+.logo span { color: var(--primary); }
+
+nav ul { display: flex; list-style: none; gap: 2rem; }
+nav a { color: var(--text); text-decoration: none; font-weight: 500; transition: 0.3s; }
+nav a:hover { color: var(--secondary); }
+
+.hero {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+
+h1 { font-size: 4rem; line-height: 1.1; margin-bottom: 1.5rem; }
+
+.gradient-text {
+    display: inline-block;
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.btn-main {
+    background: var(--primary);
+    color: white;
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    box-shadow: 0 10px 20px rgba(139, 92, 246, 0.3);
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-main:hover { 
+    transform: translateY(-3px); 
+    box-shadow: 0 15px 30px rgba(139, 92, 246, 0.5); 
+}
+
+.btn-main:disabled {
+    background: #475569;
+    cursor: not-allowed;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 3rem;
+    border-radius: 24px;
+    max-width: 500px;
+    margin: 5rem auto;
+    text-align: center;
+}
+
+input[type=range] { width: 100%; margin: 2rem 0; accent-color: var(--secondary); }
+
+.faq-item { margin-bottom: 1.5rem; }
+.faq-item h3 { color: var(--secondary); margin-bottom: 0.5rem; }
